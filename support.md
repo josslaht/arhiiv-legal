@@ -82,8 +82,6 @@ without a location and everything else works the same.
 These are known, and on the list:
 
 - **Exports can't be imported back.** CSV is one-way for now.
-- **Push and pull are set through the ISO you load a roll at.** There's no
-  separate field for box speed and shot-at speed yet.
 - **35mm and 120 only.** Half-frame, large format and instant aren't modelled.
 - **iPhone only**, and in English only.
 
