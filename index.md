@@ -96,12 +96,18 @@ built for privacy:
   applies here.
 - The events we send are counts and categories (for example, "a roll was
   completed," rounded to a range) — never your photos, frame notes, GPS
-  coordinates, or the names you give your gear or rolls. One event reports
-  when Arhiiv fails to save your data. It carries only the internal name of
+  coordinates, gear notes, or the names you give your rolls. One event
+  reports when Arhiiv fails to save your data. It carries only the internal name of
   the code that failed, so we can catch and fix data-loss bugs.
-- The one exception: if you add a custom film stock, its brand and name are
-  sent, so we can improve Arhiiv's built-in film catalog for everyone. A
-  film stock name (e.g. "Kodak Portra 400") isn't personal information.
+- There are two exceptions, both sent so we can improve Arhiiv's built-in
+  catalogs for everyone:
+  - If you add a custom film stock, its brand and name are sent. A film
+    stock name (e.g. "Kodak Portra 400") isn't personal information.
+  - If you add a camera or lens that isn't in Arhiiv's built-in catalog,
+    the text you searched the catalog for (for a camera, the Brand and Model
+    you entered) is sent, trimmed to at most 40 characters, so we can see
+    which cameras and lenses are missing. Nothing else you type into the
+    camera or lens form is sent, such as a serial number or notes.
 - TelemetryDeck's servers are hosted in the EU/Switzerland.
 
 Further detail on TelemetryDeck's own processing is at
